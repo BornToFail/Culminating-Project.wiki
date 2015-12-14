@@ -7,7 +7,7 @@ This includes
 * Directional movement key bindings 
 * The player's ability to shoot bullets
 * The player's ability to use "bombs" to clear the map
-* Additional superpower that may enhance the player's speed, fire rate or scope
+* Adding additional power-ups that may enhance the player's speed, fire rate or scope
 
 ***
 

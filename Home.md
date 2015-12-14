@@ -4,7 +4,7 @@ Welcome to the Culminating-Project wiki!
 
 * [Basic Rundown](https://github.com/BornToFail/Culminating-Project/wiki/Game-Basics) *
 * [Controls](https://github.com/BornToFail/Culminating-Project/wiki/Controls)
-* Concept Art
+* [Concept Game Art](https://github.com/BornToFail/Culminating-Project/wiki/Concept-Game-Art)
 * [Enemies](https://github.com/BornToFail/Culminating-Project/wiki/Enemies) *
 * [Game Modes](https://github.com/BornToFail/Culminating-Project/wiki/Game-Modes) * 
 

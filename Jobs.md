@@ -10,6 +10,8 @@ This includes
 * Additional superpower that may enhance the player's speed, fire rate or scope
 
 ***
+
+
 **AI Programmer- Passive and Aggressive Enemies**
 The first of two AI programmers will be mainly working on both Passive and Aggressive enemies, not including bosses.
 They will most likely be teaming up with the other AI programmer frequently. 

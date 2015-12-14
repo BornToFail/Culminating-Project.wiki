@@ -8,7 +8,7 @@ Welcome to "Nothing to Hide Argument Devil Survivor 2016 xtreme edition"'s Wiki*
 [Detailed Jobs of Born to Fail](https://github.com/BornToFail/Culminating-Project/wiki/Jobs)| [Basic info](https://github.com/BornToFail/Culminating-Project/wiki/Game-Basics) |[Concept Game Art](https://github.com/BornToFail/Culminating-Project/wiki/Concept-Game-Art)
 
 
-
+## Other Links
 ***
 * [Controls](https://github.com/BornToFail/Culminating-Project/wiki/Controls)
 * [Concept Character Art](https://github.com/BornToFail/Culminating-Project/wiki/Concept-Character-Art)

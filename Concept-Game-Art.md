@@ -1,3 +1,7 @@
+![](http://i.imgur.com/7j3733H.png)
+***
+A concept of the main menu, featuring Otto. This design is a place holder and major changes may occur.
+
 ![](http://i.imgur.com/cBCNeVx.png)
 ***
 The above image is a mock screenshot- made in Photoshop- of how the finalized game might look like.

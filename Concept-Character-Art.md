@@ -1,5 +1,9 @@
 ### Playable Characters
 ***
+![](http://i.imgur.com/OtjaCua.png)
+***
+This is one of the main playable characters, Otto. He has a main colour palette and an alternate one for multiplayer play.
+He is the fastest of the three main playable character, and is based off an Otter and a dragon.
 ### Bosses
 ***
 ![](http://i.imgur.com/156BA8Y.png)

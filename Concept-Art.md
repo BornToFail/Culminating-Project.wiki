@@ -5,3 +5,6 @@ The game window sits on the left side of the screen with a HUD sitting on the ri
 
 It may also include a timer if time allows it.
 
+![](http://i.imgur.com/3e0oYv5.png)
+***
+This is a mock screenshot -made in Photoshop- of how the finalized Pause screen may look like.

@@ -1,4 +1,4 @@
-Welcome to the Culminating-Project wiki!
+
 
 **Table of Contents**
 

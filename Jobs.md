@@ -27,3 +27,7 @@ The second of two AI programmers, this job is to work mainly on boss fights. Thi
 * Creating challenging boss fights
 * Creating creative ways to "kill" a boss
 * Implementing a health system for the boss
+***
+
+**Menu and HUD Programmer**
+The HUD Programmer will be in charge of creating an interactive Head's up display that is easy enough for the player to use and navigate throughout. 

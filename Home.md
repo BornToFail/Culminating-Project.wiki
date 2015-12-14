@@ -6,5 +6,5 @@ Welcome to the Culminating-Project wiki!
 * [Controls](https://github.com/BornToFail/Culminating-Project/wiki/Controls)
 * Concepts *
 * [Enemies](https://github.com/BornToFail/Culminating-Project/wiki/Enemies) *
-* Game Modes * 
+* [Game Modes](https://github.com/BornToFail/Culminating-Project/wiki/Game-Modes) * 
 

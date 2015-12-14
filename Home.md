@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/7j3733H.png)
 ***
-Welcome to 
+Welcome to "Nothing to Hide Argument Devil Survivor 2016 xtreme edition"'s Wiki*
 **Table of Contents**
 ## Important Links
 ***
@@ -15,3 +15,5 @@ Welcome to
 * [Concept Character Art](https://github.com/BornToFail/Culminating-Project/wiki/Concept-Character-Art)
 * [Enemies](https://github.com/BornToFail/Culminating-Project/wiki/Enemies) 
 * [Game Modes](https://github.com/BornToFail/Culminating-Project/wiki/Game-Modes) *
+
+_*Name subject to change_

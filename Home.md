@@ -13,6 +13,6 @@ Welcome to "Nothing to Hide Argument Devil Survivor 2016 xtreme edition"'s Wiki*
 * [Controls](https://github.com/BornToFail/Culminating-Project/wiki/Controls)
 * [Concept Character Art](https://github.com/BornToFail/Culminating-Project/wiki/Concept-Character-Art)
 * [Enemies](https://github.com/BornToFail/Culminating-Project/wiki/Enemies) 
-* [Game Modes](https://github.com/BornToFail/Culminating-Project/wiki/Game-Modes) *
+* [Game Modes](https://github.com/BornToFail/Culminating-Project/wiki/Game-Modes) 
 
 _*Name subject to change_

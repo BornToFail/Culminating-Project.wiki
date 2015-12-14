@@ -1,7 +1,7 @@
 This section will quickly and efficiently gloss over the different roles that members will have to take on.
 # Main Roles
 <hr>
-**Basic Controls Programmer**
+**Basic Controls Programmer--Issa**
 The basic Controls Programmer will be working mainly in the game window itself, programming the various character's movements and attacks.
 This includes
 * Directional movement key bindings 
@@ -10,7 +10,7 @@ This includes
 * Adding additional power-ups that may enhance the player's speed, fire rate or scope
 <hr>
 
-**AI Programmer- Passive and Aggressive Enemies**
+**AI Programmer- Passive and Aggressive Enemies--Undecided**
 The first of two AI programmers will be mainly working on both Passive and Aggressive enemies, not including bosses.
 They will most likely be teaming up with the other AI programmer frequently. 
 This includes
@@ -20,14 +20,14 @@ This includes
 * Aggressive enemies being able to shoot bullets in the general direction of the player
 <hr>
 
-**AI Programmer- Bosses**
+**AI Programmer- Bosses--Undecided**
 The second of two AI programmers, this job is to work mainly on boss fights. This AI programmer will probably be teaming up with the other one frequently. Parts of the Boss programmer includes
 * Creating challenging boss fights
 * Creating creative ways to "kill" a boss
 * Implementing a health system for the boss
 <hr>
 
-**Menu and HUD Programmer**
+**Menu and HUD Programmer--Meranda**
 The HUD Programmer will be in charge of creating an interactive Head's up display that is easy enough for the player to use and navigate throughout. Parts of the HUD programmer's job includes
 * Creating the Main Menu
 * Creating an options menu
@@ -38,21 +38,21 @@ The HUD Programmer will be in charge of creating an interactive Head's up displa
 <hr>
 # Side Roles
 <hr>
-**Artist**
+**Artist--Meranda**
 The Artist will be in charge of all of the art assets. This includes
 * Creating the backgrounds
 * Creating all sprites
 * Creating character designs
 * Getting input from other group members before finalizing designs
 <hr>
-**Music Director**
+**Music Director--Aden**
 The Music Director is in charge of all the music and sound effects needed. This includes
 * Finding or creating main menu music
 * Finding or creating standard game play music
 * Finding or creating boss theme music
 * Finding or creating all needed sound effects
 <hr>
-**Writer**
+**Writer--Meranda**
 _This job may be cut due to time constraints._
 The writer takes care of all the script or dialogue needed for cut-scenes or the general plot or story of the game.
 This includes

@@ -2,8 +2,18 @@
 ***
 ![](http://i.imgur.com/OtjaCua.png)
 ***
-This is one of the main playable characters, Otto. He has a main colour palette and an alternate one for multiplayer play.
-He is the fastest of the three main playable character, and is based off an Otter and a dragon.
+**Otto** 
+He is the fastest of the three main playable characters, and is based off an Otter and a dragon.
+He has a main colour palette and an alternate one for multi-player play.
+He's laid back and likes to joke around.
+***
+![](http://i.imgur.com/SpGimqf.png)
+***
+**Fennel** 
+She is of average speed, and is based off a fennec fox.
+She may look innocent, but she's actually cunning and has a snappy attitude
+***
+
 ### Bosses
 ***
 ![](http://i.imgur.com/156BA8Y.png)

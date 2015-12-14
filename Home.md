@@ -1,5 +1,6 @@
-
-
+![](http://i.imgur.com/7j3733H.png)
+***
+Welcome to 
 **Table of Contents**
 
 * [Basic Rundown](https://github.com/BornToFail/Culminating-Project/wiki/Game-Basics) *

@@ -8,9 +8,7 @@ This includes
 * The player's ability to shoot bullets
 * The player's ability to use "bombs" to clear the map
 * Adding additional power-ups that may enhance the player's speed, fire rate or scope
-
 ***
-
 
 **AI Programmer- Passive and Aggressive Enemies**
 The first of two AI programmers will be mainly working on both Passive and Aggressive enemies, not including bosses.
@@ -28,6 +26,7 @@ The second of two AI programmers, this job is to work mainly on boss fights. Thi
 * Creating creative ways to "kill" a boss
 * Implementing a health system for the boss
 ***
+
 
 **Menu and HUD Programmer**
 The HUD Programmer will be in charge of creating an interactive Head's up display that is easy enough for the player to use and navigate throughout. Parts of the HUD programmer's job includes

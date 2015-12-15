@@ -20,7 +20,7 @@ This includes
 * Aggressive enemies being able to shoot bullets in the general direction of the player
 <hr>
 
-**AI Programmer- Bosses--_Undecided_**
+**AI Programmer- Bosses--_Aden_**
 The second of two AI programmers, this job is to work mainly on boss fights. This AI programmer will probably be teaming up with the other one frequently. Parts of the Boss programmer includes
 * Creating challenging boss fights
 * Creating creative ways to "kill" a boss

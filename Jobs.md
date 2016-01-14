@@ -5,17 +5,17 @@ Finished roles will be _italicized_
 **Basic Controls Programmer--_Issa_**
 The basic Controls Programmer will be working mainly in the game window itself, programming the various character's movements and attacks.
 This includes
-* Directional movement key bindings 
-* The player's ability to shoot bullets
+* _Directional movement key bindings_ 
+* _The player's ability to shoot bullets_
 * The player's ability to use "bombs" to clear the map
 * Adding additional power-ups that may enhance the player's speed, fire rate or scope
 <hr>
 
-**AI Programmer- Passive and Aggressive Enemies--_Undecided_**
+**AI Programmer- Passive and Aggressive Enemies--Steven**
 The first of two AI programmers will be mainly working on both Passive and Aggressive enemies, not including bosses.
 They will most likely be teaming up with the other AI programmer frequently. 
 This includes
-* Passive/Aggressive enemies spawning in from front and side directions
+* _Passive/Aggressive enemies spawning in from front and side directions_
 * Passive/Aggressive enemies following different paths (the way they exit off screen)
 * Aggressive enemies being able to shoot bullets of their own randomly
 * Aggressive enemies being able to shoot bullets in the general direction of the player
@@ -30,7 +30,7 @@ The second of two AI programmers, this job is to work mainly on boss fights. Thi
 
 **Menu and HUD Programmer--_Meranda_**
 The HUD Programmer will be in charge of creating an interactive Head's up display that is easy enough for the player to use and navigate throughout. Parts of the HUD programmer's job includes
-* Creating the Main Menu
+* _Creating the Main Menu_
 * Creating an options menu
 * Making a working HUD in the actual game component that shows and updates lives, score, etc
 * Creating the "Pause" screen
@@ -42,8 +42,8 @@ The HUD Programmer will be in charge of creating an interactive Head's up displa
 **Artist--_Meranda_**
 The Artist will be in charge of all of the art assets. This includes
 * Creating the backgrounds
-* Creating all sprites
-* Creating character designs
+* _Creating all sprites_
+* _Creating character designs_
 * Getting input from other group members before finalizing designs
 <hr>
 **Music Director--_Aden_**

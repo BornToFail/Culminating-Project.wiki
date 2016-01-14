@@ -1,6 +1,7 @@
 This section will quickly and efficiently gloss over the different roles that members will have to take on.
 # Main Roles
 <hr>
+Finished roles will be _italicized_
 **Basic Controls Programmer--_Issa_**
 The basic Controls Programmer will be working mainly in the game window itself, programming the various character's movements and attacks.
 This includes

@@ -5,20 +5,24 @@ Finished roles will be _italicized_
 **Basic Controls Programmer--_Issa_**
 The basic Controls Programmer will be working mainly in the game window itself, programming the various character's movements and attacks.
 This includes
-* _Directional movement key bindings_ 
-* _The player's ability to shoot bullets_
 * The player's ability to use "bombs" to clear the map
 * Adding additional power-ups that may enhance the player's speed, fire rate or scope
+
+* _Directional movement key bindings_ 
+* _The player's ability to shoot bullets_
 <hr>
 
 **AI Programmer- Passive and Aggressive Enemies--Steven**
 The first of two AI programmers will be mainly working on both Passive and Aggressive enemies, not including bosses.
 They will most likely be teaming up with the other AI programmer frequently. 
 This includes
-* _Passive/Aggressive enemies spawning in from front and side directions_
+
 * Passive/Aggressive enemies following different paths (the way they exit off screen)
 * Aggressive enemies being able to shoot bullets of their own randomly
 * Aggressive enemies being able to shoot bullets in the general direction of the player
+
+* _Passive/Aggressive enemies spawning in from front and side directions_
+* _Worked on testcases_
 <hr>
 
 **AI Programmer- Bosses--_Aden_**
@@ -30,13 +34,19 @@ The second of two AI programmers, this job is to work mainly on boss fights. Thi
 
 **Menu and HUD Programmer--_Meranda_**
 The HUD Programmer will be in charge of creating an interactive Head's up display that is easy enough for the player to use and navigate throughout. Parts of the HUD programmer's job includes
-* _Creating the Main Menu_
-* Creating an options menu
-* _Making a working HUD in the actual game component that shows and updates lives, score, etc_
+
+* Implement story mode- 5% done
+* Creating an options menu- 25% done
 * Creating the "Pause" screen- 50% done
 * Making a working Highscore system- 50% done
-* _Making the "Game Over" screen_
 
+* _Created the Main Menu_
+* _Making the "Game Over" screen_
+* _Made a working HUD in the actual game component that shows and updates lives, score, etc_
+
+* _Created player collision with enemy_
+* _Created bullet collision with enemy_
+* _Created death cooldown_
 <hr>
 # Side Roles
 <hr>

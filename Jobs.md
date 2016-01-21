@@ -32,9 +32,10 @@ The second of two AI programmers, this job is to work mainly on boss fights. Thi
 The HUD Programmer will be in charge of creating an interactive Head's up display that is easy enough for the player to use and navigate throughout. Parts of the HUD programmer's job includes
 * _Creating the Main Menu_
 * Creating an options menu
-* Making a working HUD in the actual game component that shows and updates lives, score, etc
-* Creating the "Pause" screen
-* Making the "Game Over" screen
+* _Making a working HUD in the actual game component that shows and updates lives, score, etc_
+* Creating the "Pause" screen- 50% done
+* Making a working Highscore system- 50% done
+* _Making the "Game Over" screen_
 
 <hr>
 # Side Roles

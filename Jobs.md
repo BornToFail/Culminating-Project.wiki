@@ -5,11 +5,11 @@ Finished roles will be _italicized_
 **Basic Controls Programmer--_Issa_**
 The basic Controls Programmer will be working mainly in the game window itself, programming the various character's movements and attacks.
 This includes
-* The player's ability to use "bombs" to clear the map
-* Adding additional power-ups that may enhance the player's speed, fire rate or scope
 
 * _Directional movement key bindings_ 
 * _The player's ability to shoot bullets_
+
+* _Helped Aden add in the boss_ 
 <hr>
 
 **AI Programmer- Passive and Aggressive Enemies--Steven**
@@ -17,10 +17,8 @@ The first of two AI programmers will be mainly working on both Passive and Aggre
 They will most likely be teaming up with the other AI programmer frequently. 
 This includes
 
-* Passive/Aggressive enemies following different paths (the way they exit off screen)
-* Aggressive enemies being able to shoot bullets of their own randomly
-* Aggressive enemies being able to shoot bullets in the general direction of the player
 
+* _Implemented the MovingObjects class_
 * _Passive/Aggressive enemies spawning in from front and side directions_
 * _Worked on testcases_
 <hr>
@@ -38,10 +36,11 @@ The HUD Programmer will be in charge of creating an interactive Head's up displa
 * Implement story mode- 5% done
 * Creating an options menu- 25% done
 * Creating the "Pause" screen- 50% done
-* Making a working Highscore system- 50% done
 
+* _Implemented different types of enemies and bullet types_
+* _Made working Highscore system_
 * _Created the Main Menu_
-* _Making the "Game Over" screen_
+* Madethe "Game Over" screen_
 * _Made a working HUD in the actual game component that shows and updates lives, score, etc_
 
 * _Created player collision with enemy_
@@ -52,7 +51,6 @@ The HUD Programmer will be in charge of creating an interactive Head's up displa
 <hr>
 **Artist--_Meranda_**
 The Artist will be in charge of all of the art assets. This includes
-* Creating the backgrounds
 * _Creating all sprites_
 * _Creating character designs_
 * Getting input from other group members before finalizing designs
